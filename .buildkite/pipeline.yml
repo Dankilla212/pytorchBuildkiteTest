@@ -1,3 +1,8 @@
 steps:
   - label: "machine check"
     command: bash .buildkite/check.sh
+    checkout:
+      sparse:
+        - .buildkite
+      depth: 1
+      submodules: false
