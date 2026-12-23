@@ -3,6 +3,5 @@ steps:
     command: bash .buildkite/check.sh
     checkout:
       sparse:
-        - .buildkite
-      depth: 1
-      submodules: false
+        paths:
+          - .buildkite/
